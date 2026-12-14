@@ -3,17 +3,18 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    'Swap only brackets: "Studio e-commerce photo of [product], '
-    '[colour/material], [key detail], front facing camera, centred, '
-    'fills 80% of frame, 10% margins, '
-    '3/4 view, camera 20° above, 85mm, f/8, ISO100, sharp front-to-back. '
-    'Seamless #FFFFFF background/surface, 5500K softbox 45° upper-left, '
-    'key:fill 3:1 with white bounce right, soft shadow to lower-right, '
-    'neutral white balance, true colour, commercial style, 1:1, 2048px. '
-    'No hands, props, text, watermark, harsh reflection, blur or distortion." '
-    'Example: 350ml matte sage ceramic mug, speckled glaze, plain front, '
-    'C-handle right, same setup. QC: reject if cropped, shape warped, edges '
-    'soft, colour shifted, highlights blown or background grey.'
+    'Swap only brackets: "Product photo: [product], [colour/material], '
+    '[detail], centred 80%, 3/4 view, camera 20° above, 85mm f/8 ISO100. '
+    'Seamless #FFFFFF, 5500K softbox 45° upper-left, key:fill 3:1, '
+    'bounce right, soft shadow lower-right, true colour, 1:1 2048px. '
+    'No hands/props/text/watermark/blur/distortion." '
+    'Example: "Product photo: 350ml mug, matte sage ceramic, '
+    'speckled glaze, C-handle right, centred 80%, 3/4 view, '
+    'camera 20° above, 85mm f/8 ISO100. Seamless #FFFFFF, '
+    '5500K softbox 45° upper-left, key:fill 3:1, bounce right, '
+    'soft shadow lower-right, true colour, 1:1 2048px. '
+    'No hands/props/text/watermark/blur/distortion." '
+    'QC reject: cropped/warped/soft/colour-shifted/blown highlights/grey bg.'
 )
 
 
